@@ -4,53 +4,19 @@
 📁 **Secteur :** Nouvelles catégories — Livres  
 🔗 **Lien :** https://github.com/secouworld/livres-bibliotheque
 
-## Description
-Application à concevoir pour gérer une bibliothèque numérique.
+## Catalogue personnel hors ligne
 
-## Domaines / Métiers / Consoles concernés
-- Livres
-- liseuses et bibliothèques
+`examples/catalogue-local/` permet d’enregistrer manuellement des références papier, e-book et audio, de rechercher sans distinction d’accents, de suivre l’état de lecture et d’exporter un CSV. Le vérificateur ISBN-10/ISBN-13 contrôle le chiffre de validation; l’ISBN reste facultatif.
 
-## Fonctionnalités prévues
-- Catalogue, recherche et suivi de lecture
+Ouvrir `examples/catalogue-local/index.html` directement ou lancer `python src/main.py` depuis la racine, puis visiter `http://127.0.0.1:8000/examples/catalogue-local/`. Le serveur local n’écoute que sur `127.0.0.1`. Voir [`docs/GUIDE-CATALOGUE-LOCAL.md`](docs/GUIDE-CATALOGUE-LOCAL.md).
 
-## Structure du dépôt
-- `docs/` : documentation associée
-- `src/` : squelette du code principal (Logiciel)
-- `scripts/` : squelette utilitaire (Utilitaires)
-- `assets/` : emplacement de ressources (Autre)
+Les données sont temporaires et l’outil ne recherche, ne télécharge ni ne fournit aucun livre. Il ne contourne pas les DRM; l’ISBN n’accorde aucun droit d’accès.
 
-## État
-Les fonctionnalités d’application citées plus haut restent des pistes et ne
-sont pas implémentées dans ce dépôt. Les guides pratiques ci-dessous sont
-disponibles.
+## Guides et ressources
 
-## Guide pratique
 - [Organiser une bibliothèque avec calibre](TUTORIEL.md)
 - [Fiche de lecture et de droits](docs/fiche-lecture.md)
+- [Ressources open source](RESSOURCES.md)
+- [Tests du catalogue](tests/catalog.test.cjs)
 
-Aucun livre ou fichier protégé n’est inclus; le guide recommande de ne pas
-contourner les protections numériques.
-
-## Classement et suivi
-
-- **Catégorie :** Logiciel
-- **Secteur :** Nouvelles catégories — Livres
-- **Lien :** https://github.com/secouworld/livres-bibliotheque
-- **Description :** Application à concevoir pour gérer une bibliothèque numérique.
-
-## Fonctionnalités prévues
-
-- Catalogue, recherche et suivi de lecture
-
-## Structure
-
-- `docs/` : documentation du projet
-- `src/` : squelette logiciel prévu, le cas échéant
-- `scripts/` : squelette utilitaire prévu, le cas échéant
-- `assets/` : emplacement de ressources à ajouter, le cas échéant
-
-## Statut
-
-Squelette de démarrage uniquement; les fonctionnalités listées sont prévues et ne sont pas déclarées comme implémentées.
 Suivi central : https://github.com/secouworld/github-sync/blob/main/GITHUB_PROJECTS_SYNC.md

@@ -1,12 +1,10 @@
 # Nouvelles catégories — Livres
 
-Application à concevoir pour gérer une bibliothèque numérique.
-
 **Catégorie :** Logiciel  
-**Couverture :** Livres, liseuses et bibliothèques
+**Couverture :** Références de livres, recherche personnelle et suivi de lecture
 
-## Pistes prévues
+## Outil disponible
 
-- Catalogue, recherche et suivi de lecture
+- `examples/catalogue-local/` : catalogue manuel hors ligne avec recherche, contrôle ISBN-10/13 et export CSV.
 
-Ce dépôt contient un squelette de démarrage. Les pistes ci-dessus ne sont pas des fonctionnalités implémentées.
+Aucun texte, fichier, couverture ou autre contenu d’ouvrage n’est fourni. Le catalogue ne vérifie pas les droits; voir [`GUIDE-CATALOGUE-LOCAL.md`](GUIDE-CATALOGUE-LOCAL.md) et [`fiche-lecture.md`](fiche-lecture.md).
