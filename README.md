@@ -20,8 +20,17 @@ Application à concevoir pour gérer une bibliothèque numérique.
 - `scripts/` : squelette utilitaire (Utilitaires)
 - `assets/` : emplacement de ressources (Autre)
 
-## Statut
-🚧 Squelette prévu — fonctionnalités non implémentées. Synchronisé avec GITHUB_PROJECTS_SYNC.md.
+## État
+Les fonctionnalités d’application citées plus haut restent des pistes et ne
+sont pas implémentées dans ce dépôt. Les guides pratiques ci-dessous sont
+disponibles.
+
+## Guide pratique
+- [Organiser une bibliothèque avec calibre](TUTORIEL.md)
+- [Fiche de lecture et de droits](docs/fiche-lecture.md)
+
+Aucun livre ou fichier protégé n’est inclus; le guide recommande de ne pas
+contourner les protections numériques.
 
 ## Classement et suivi
 
